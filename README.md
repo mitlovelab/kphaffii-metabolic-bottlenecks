@@ -1,5 +1,3 @@
-# Metabolic Upregulation (Paper 1) — Code & Data
-
 Computational code and data accompanying the manuscript
 **"Genome-Scale Metabolic Models Identify Metabolic Bottlenecks in Production of
 Recombinant Proteins in *Komagataella phaffii*"** (Acharya et al.).
